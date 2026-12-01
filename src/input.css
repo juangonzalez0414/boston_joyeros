@@ -207,7 +207,10 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 20px;
+    font-size: 27px;
+    color: #8A6D3F;
+    background: radial-gradient(circle at 30% 25%, #FFFFFF, #F7F1E7);
+    box-shadow: inset 0 0 0 1px rgba(176,144,90,.35);
   }
 
   .countdown-pill {
@@ -266,96 +269,136 @@
     transition: transform .1s linear;
   }
 
-  /* ---------- Íconos tipo app (accesos rápidos) ---------- */
-  .app-icon {
+  /* ---------- Íconos de línea fina ---------- */
+  .ico {
+    width: 1em;
+    height: 1em;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.35;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* ---------- Accesos rápidos ---------- */
+  .quick-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .quick-link {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
+    padding: 4px 2px;
     -webkit-tap-highlight-color: transparent;
   }
-  .app-icon-tile {
-    width: 60px;
-    height: 60px;
-    border-radius: 16px; /* proporción de los íconos de iPhone */
+  .quick-link + .quick-link::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 16px;
+    height: 28px;
+    width: 1px;
+    background: linear-gradient(transparent, rgba(176,144,90,.45), transparent);
+  }
+  .quick-ico {
+    width: 52px;
+    height: 52px;
+    border-radius: 9999px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 22px;
-    box-shadow: inset 0 0 0 1px rgba(29,29,31,.04), 0 6px 16px -10px rgba(29,29,31,.35);
-    transition: transform .35s var(--ease-apple), box-shadow .35s var(--ease-apple);
+    font-size: 25px;
+    color: #8A6D3F;
+    background: radial-gradient(circle at 30% 25%, #FFFFFF, #F7F1E7);
+    box-shadow: inset 0 0 0 1px rgba(176,144,90,.35);
+    transition: transform .45s var(--ease-apple), background-color .3s, color .3s, box-shadow .3s;
   }
-  .app-icon-label {
-    font-size: 12px;
+  .quick-label {
+    font-size: 11px;
     font-weight: 500;
-    color: #1D1D1F;
-    letter-spacing: -0.01em;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #6E6E73;
     white-space: nowrap;
+    transition: color .3s;
   }
-  .app-icon:active .app-icon-tile { transform: scale(.9); }
+  .quick-link:active .quick-ico { transform: scale(.94); }
   @media (hover: hover) {
-    .app-icon:hover .app-icon-tile { transform: translateY(-3px); box-shadow: inset 0 0 0 1px rgba(29,29,31,.04), 0 12px 22px -12px rgba(29,29,31,.4); }
+    .quick-link:hover .quick-ico { transform: translateY(-2px); color: #fff; background: #B0905A; box-shadow: inset 0 0 0 1px #B0905A, 0 10px 20px -12px rgba(138,109,63,.6); }
+    .quick-link:hover .quick-label { color: #1D1D1F; }
   }
   @media (min-width: 640px) {
-    .app-icon-tile { width: 68px; height: 68px; border-radius: 18px; font-size: 24px; }
-    .app-icon-label { font-size: 13px; }
+    .quick-ico { width: 60px; height: 60px; font-size: 27px; }
+    .quick-label { font-size: 11.5px; letter-spacing: .14em; }
   }
 
-  /* ---------- Lista agrupada estilo Ajustes ---------- */
-  .ios-list {
+  /* ---------- Lista de contacto ---------- */
+  .contact-list {
     background: #fff;
-    border-radius: 14px;
+    border-radius: 18px;
     overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(29,29,31,.06);
   }
-  .ios-row {
+  .contact-row {
     position: relative;
     display: flex;
     align-items: center;
-    gap: 14px;
-    min-height: 56px;
-    padding: 10px 16px;
+    gap: 16px;
+    min-height: 60px;
+    padding: 12px 20px;
     -webkit-tap-highlight-color: transparent;
-    transition: background-color .2s;
+    transition: background-color .25s;
   }
-  .ios-list li + li .ios-row::before {
+  .contact-list li + li .contact-row::before {
     content: "";
     position: absolute;
     top: 0;
-    left: 60px;
-    right: 0;
+    left: 70px;
+    right: 20px;
     height: 1px;
-    background: rgba(60, 60, 67, .12);
+    background: rgba(29,29,31,.07);
   }
-  .ios-row:active { background: #E5E5EA; }
-  @media (hover: hover) { .ios-row:hover { background: #F2F2F7; } }
-  .ios-ico {
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
+  .contact-row:active { background: #FAF6EF; }
+  .contact-ico {
+    width: 36px;
+    height: 36px;
+    border-radius: 9999px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #fff;
-    font-size: 15px;
+    color: #8A6D3F;
+    font-size: 19px;
+    box-shadow: inset 0 0 0 1px rgba(176,144,90,.35);
+    transition: background-color .3s, color .3s;
   }
-  .ios-row-text {
+  .contact-text {
     flex: 1;
     display: flex;
     flex-direction: column;
     font-size: 16px;
     color: #1D1D1F;
-    line-height: 1.25;
+    line-height: 1.3;
   }
-  .ios-row-text small {
+  .contact-text small {
     font-size: 13px;
     color: #86868B;
   }
-  .ios-chev {
-    color: #C4C4C7;
-    font-size: 22px;
-    line-height: 1;
-    font-weight: 300;
+  .contact-go {
+    color: #B0905A;
+    font-size: 16px;
+    opacity: .55;
+    display: flex;
+    transition: transform .35s var(--ease-apple), opacity .25s;
+  }
+  @media (hover: hover) {
+    .contact-row:hover { background: #FCFAF6; }
+    .contact-row:hover .contact-ico { background: #B0905A; color: #fff; }
+    .contact-row:hover .contact-go { opacity: 1; transform: translate(2px,-2px); }
   }
 
   /* ---------- Barra de pestañas inferior ---------- */
@@ -379,11 +422,11 @@
     -webkit-tap-highlight-color: transparent;
     transition: color .25s;
   }
-  .tab i {
-    font-size: 19px;
+  .tab i, .tab .ico {
+    font-size: 21px;
     transition: transform .3s var(--ease-apple);
   }
-  .tab:active i { transform: scale(.85); }
+  .tab:active i, .tab:active .ico { transform: scale(.85); }
   .tab.is-active { color: #8A6D3F; }
   .tab-wa { color: #1F9D49; }
 

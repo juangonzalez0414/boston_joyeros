@@ -7,7 +7,7 @@
     <meta name="description" content="Boston Joyeros: joyería en Oro 18K y Plata Ley 925 en el C.C. Los Panches, Ibagué. Anillos, candongas y diseños a medida. Encuentre el regalo perfecto esta Navidad.">
     <meta name="theme-color" content="#FBFBFD">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Boston Joyeros · Regale para siempre">
+    <meta property="og:title" content="Boston Joyeros · Brillo que se hereda">
     <meta property="og:description" content="Joyería en Oro 18K y Plata 925 en Ibagué. Piezas clásicas y diseños a medida.">
     <meta property="og:image" content="src/img/4.png">
     <meta property="og:locale" content="es_CO">
@@ -53,6 +53,20 @@
     </script>
 </head>
 <body class="bg-paper text-ink font-sans pb-[calc(58px+env(safe-area-inset-bottom))] md:pb-0">
+    <!-- Íconos de línea fina (estilo joyería) -->
+    <svg width="0" height="0" class="absolute" aria-hidden="true">
+        <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5C10.5 5 6.5 4.5 6.5 7c0 1.5 2.5 1.5 5.5 1.5zm0 0c1.5-3.5 5.5-4 5.5-1.5 0 1.5-2.5 1.5-5.5 1.5z"/></symbol>
+        <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="15" r="6"/><path d="M9.5 6.5 12 9l2.5-2.5-1-2h-3z"/></symbol>
+        <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M6.5 4h11L21 9l-9 11L3 9z"/><path d="M3 9h18M8.5 4l-1 5L12 20l4.5-11-1-5"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a11 11 0 0 0 5.6 5.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+        <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-5.5H9V20H4z"/></symbol>
+        <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 3 6.5 9.5 9 18h6l2.5-8.5z"/><path d="M12 3v7.8M8.5 21h7"/><circle cx="12" cy="12" r="1.2"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+        <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 6.5l2.5-2M9.5 19.5l2.5-2 2.5 2"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    </svg>
 
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] btn-pill btn-dark">Saltar al contenido</a>
 
@@ -105,10 +119,10 @@
 
             <p class="reveal eyebrow mt-7" style="--d:80ms">Navidad <span class="season-year">2026</span></p>
             <h1 class="reveal headline-xl mt-3 text-[clamp(2.75rem,10vw,6rem)]" style="--d:140ms">
-                Regale <span class="text-champagne whitespace-nowrap">para siempre.</span>
+                Brillo que <span class="text-champagne whitespace-nowrap">se hereda.</span>
             </h1>
             <p class="reveal lead mt-5 mx-auto max-w-[620px] text-[clamp(1.1rem,2.4vw,1.5rem)]" style="--d:220ms">
-                Joyas en Oro 18K y Plata Ley 925, hechas para acompañar toda la vida. En el corazón de Ibagué.
+                Joyas en Oro 18K y Plata Ley 925, hechas para pasar de generación en generación.
             </p>
 
             <div class="reveal mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-4" style="--d:300ms">
@@ -116,24 +130,12 @@
                 <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20estoy%20buscando%20un%20regalo.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer" class="link-arrow text-[17px]">Hablar con un asesor <span class="chev">›</span></a>
             </div>
 
-            <!-- Accesos rápidos (estilo íconos de app) -->
-            <nav aria-label="Accesos rápidos" class="reveal mt-10 sm:mt-12 mx-auto max-w-[460px] grid grid-cols-4 gap-2 sm:gap-4" style="--d:380ms">
-                <a href="#regalos" class="app-icon">
-                    <span class="app-icon-tile bg-blush text-blush-ink"><i class="fas fa-gift"></i></span>
-                    <span class="app-icon-label">Regalos</span>
-                </a>
-                <a href="#colecciones" class="app-icon">
-                    <span class="app-icon-tile bg-sand text-gold-ink"><i class="fas fa-ring"></i></span>
-                    <span class="app-icon-label">Anillos</span>
-                </a>
-                <a href="#regalos" data-open-tab="unico" class="app-icon">
-                    <span class="app-icon-tile bg-sage text-sage-ink"><i class="fas fa-gem"></i></span>
-                    <span class="app-icon-label">A medida</span>
-                </a>
-                <a href="#visitenos" class="app-icon">
-                    <span class="app-icon-tile bg-[#E6ECF3] text-[#4A6585]"><i class="fas fa-location-dot"></i></span>
-                    <span class="app-icon-label">Cómo llegar</span>
-                </a>
+            <!-- Accesos rápidos -->
+            <nav aria-label="Accesos rápidos" class="reveal quick-links mt-10 sm:mt-12 mx-auto max-w-[560px]" style="--d:380ms">
+                <a href="#regalos" class="quick-link"><span class="quick-ico"><svg class="ico" aria-hidden="true"><use href="#i-gift"/></svg></span><span class="quick-label">Regalos</span></a>
+                <a href="#colecciones" class="quick-link"><span class="quick-ico"><svg class="ico" aria-hidden="true"><use href="#i-ring"/></svg></span><span class="quick-label">Anillos</span></a>
+                <a href="#regalos" data-open-tab="unico" class="quick-link"><span class="quick-ico"><svg class="ico" aria-hidden="true"><use href="#i-diamond"/></svg></span><span class="quick-label">A medida</span></a>
+                <a href="#visitenos" class="quick-link"><span class="quick-ico"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="quick-label">Visítenos</span></a>
             </nav>
 
             <!-- Imagen principal con zoom ligado al scroll -->
@@ -162,7 +164,7 @@
                 <h2 class="reveal headline-lg mt-3 text-[clamp(2.25rem,6vw,4rem)]" style="--d:80ms">¿Para quién es el regalo?</h2>
                 <div id="countdown" class="reveal mt-6" style="--d:160ms">
                     <span class="countdown-pill">
-                        <i class="fas fa-snowflake text-gold text-[13px]"></i>
+                        <svg class="ico text-gold text-[14px]" aria-hidden="true"><use href="#i-snow"/></svg>
                         <span id="countdown-text">Faltan pocos días para Nochebuena</span>
                     </span>
                 </div>
@@ -302,17 +304,17 @@
 
             <div class="mt-12 sm:mt-16 grid gap-5 sm:gap-6 md:grid-cols-3">
                 <div class="reveal tile bg-white p-8 sm:p-10" style="--d:0ms">
-                    <span class="icon-bubble bg-sand text-gold-ink"><i class="fas fa-gem"></i></span>
+                    <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-diamond"/></svg></span>
                     <h3 class="headline-md mt-6 text-[22px]">Calidad certificada</h3>
                     <p class="lead mt-2 text-[16px]">Trabajamos con Oro de 18 kilates y Plata Ley 925, garantizando la pureza en cada gramo.</p>
                 </div>
                 <div class="reveal tile bg-white p-8 sm:p-10" style="--d:120ms">
-                    <span class="icon-bubble bg-sage text-sage-ink"><i class="fas fa-pen-nib"></i></span>
+                    <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-pen"/></svg></span>
                     <h3 class="headline-md mt-6 text-[22px]">Diseño a medida</h3>
                     <p class="lead mt-2 text-[16px]">Creamos la joya de sus sueños desde cero, con atención personalizada y profesional.</p>
                 </div>
                 <div class="reveal tile bg-white p-8 sm:p-10" style="--d:240ms">
-                    <span class="icon-bubble bg-blush text-blush-ink"><i class="fas fa-shield-halved"></i></span>
+                    <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span>
                     <h3 class="headline-md mt-6 text-[22px]">Garantía real</h3>
                     <p class="lead mt-2 text-[16px]">Nuestro respaldo técnico y mantenimiento aseguran que su joya luzca siempre como el primer día.</p>
                 </div>
@@ -339,31 +341,31 @@
                     <p class="text-ink-2 mt-1">Ibagué, Tolima · Lunes a sábado, 9:00 a. m. a 7:00 p. m.</p>
                     <p class="text-ink-3 text-[14px] mt-1">Atención prioritaria con cita previa.</p>
 
-                    <ul class="ios-list mt-7">
-                        <li><a href="https://maps.app.goo.gl/omNQLNvbTcsRSPRR7" target="_blank" rel="noopener noreferrer" class="ios-row">
-                            <span class="ios-ico bg-[#007AFF]"><i class="fas fa-location-arrow"></i></span>
-                            <span class="ios-row-text">Cómo llegar<small>Abrir en Google Maps</small></span>
-                            <span class="ios-chev">›</span>
+                    <ul class="contact-list mt-7">
+                        <li><a href="https://maps.app.goo.gl/omNQLNvbTcsRSPRR7" target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <span class="contact-ico"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                            <span class="contact-text">Cómo llegar<small>Abrir en Google Maps</small></span>
+                            <span class="contact-go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                         </a></li>
-                        <li><a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="ios-row">
-                            <span class="ios-ico bg-[#34C759]"><i class="fab fa-whatsapp"></i></span>
-                            <span class="ios-row-text">WhatsApp<small>+57 317 552 6605</small></span>
-                            <span class="ios-chev">›</span>
+                        <li><a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <span class="contact-ico"><i class="fab fa-whatsapp"></i></span>
+                            <span class="contact-text">WhatsApp<small>+57 317 552 6605</small></span>
+                            <span class="contact-go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                         </a></li>
-                        <li><a href="tel:+573175526605" class="ios-row">
-                            <span class="ios-ico bg-[#8E8E93]"><i class="fas fa-phone"></i></span>
-                            <span class="ios-row-text">Llamar<small>+57 317 552 6605</small></span>
-                            <span class="ios-chev">›</span>
+                        <li><a href="tel:+573175526605" class="contact-row">
+                            <span class="contact-ico"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+                            <span class="contact-text">Llamar<small>+57 317 552 6605</small></span>
+                            <span class="contact-go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                         </a></li>
-                        <li><a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" class="ios-row">
-                            <span class="ios-ico bg-[#B0905A]"><i class="far fa-calendar"></i></span>
-                            <span class="ios-row-text">Agendar cita<small>Atención prioritaria</small></span>
-                            <span class="ios-chev">›</span>
+                        <li><a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <span class="contact-ico"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+                            <span class="contact-text">Agendar cita<small>Atención prioritaria</small></span>
+                            <span class="contact-go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                         </a></li>
-                        <li><a href="https://www.instagram.com/boston_joyeros_1/" target="_blank" rel="noopener noreferrer" class="ios-row">
-                            <span class="ios-ico bg-[linear-gradient(45deg,#F9A13A,#E1306C,#833AB4)]"><i class="fab fa-instagram"></i></span>
-                            <span class="ios-row-text">Instagram<small>@boston_joyeros_1</small></span>
-                            <span class="ios-chev">›</span>
+                        <li><a href="https://www.instagram.com/boston_joyeros_1/" target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <span class="contact-ico"><i class="fab fa-instagram"></i></span>
+                            <span class="contact-text">Instagram<small>@boston_joyeros_1</small></span>
+                            <span class="contact-go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span>
                         </a></li>
                     </ul>
                 </div>
@@ -429,10 +431,10 @@
     <!-- ===================== BARRA DE PESTAÑAS (móvil, estilo iPhone) ===================== -->
     <nav id="tabbar" class="tabbar md:hidden fixed bottom-0 inset-x-0 z-40" aria-label="Navegación inferior">
         <div class="grid grid-cols-5 pt-1.5 pb-[max(6px,env(safe-area-inset-bottom))]">
-            <a href="#inicio" class="tab is-active" data-tab-spy="inicio"><i class="fas fa-house"></i><span>Inicio</span></a>
-            <a href="#regalos" class="tab" data-tab-spy="regalos"><i class="fas fa-gift"></i><span>Regalos</span></a>
-            <a href="#colecciones" class="tab" data-tab-spy="colecciones"><i class="fas fa-gem"></i><span>Colecciones</span></a>
-            <a href="#visitenos" class="tab" data-tab-spy="visitenos"><i class="fas fa-location-dot"></i><span>Visítenos</span></a>
+            <a href="#inicio" class="tab is-active" data-tab-spy="inicio"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Inicio</span></a>
+            <a href="#regalos" class="tab" data-tab-spy="regalos"><svg class="ico" aria-hidden="true"><use href="#i-gift"/></svg><span>Regalos</span></a>
+            <a href="#colecciones" class="tab" data-tab-spy="colecciones"><svg class="ico" aria-hidden="true"><use href="#i-diamond"/></svg><span>Colecciones</span></a>
+            <a href="#visitenos" class="tab" data-tab-spy="visitenos"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Visítenos</span></a>
             <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="tab tab-wa"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
         </div>
     </nav>
