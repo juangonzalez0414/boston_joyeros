@@ -1,18 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="gold" x1="14" y1="12" x2="52" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#F1D592"/>
-      <stop offset="0.45" stop-color="#D4AF37"/>
-      <stop offset="1" stop-color="#A68018"/>
-    </linearGradient>
-    <radialGradient id="shine" cx="24" cy="18" r="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#0F0F10"/>
-  <circle cx="32" cy="32" r="20" fill="none" stroke="url(#gold)" stroke-width="5"/>
-  <circle cx="32" cy="32" r="14" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="2"/>
-  <path d="M8 8h48v48H8z" fill="url(#shine)"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="700" fill="url(#gold)">B</text>
+  <style>
+    .ink { fill: #1D1D1F; }
+    .ink-2 { fill: #3A3A3C; }
+    .facet { stroke: #FFFFFF; }
+    .line { stroke: #1D1D1F; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #F5F5F7; }
+      .ink-2 { fill: #FFFFFF; }
+      .facet { stroke: #1D1D1F; }
+      .line { stroke: #F5F5F7; }
+    }
+  </style>
+  <!-- Diamante (negro en modo claro, claro en modo oscuro; fondo transparente) -->
+  <path class="ink" d="M7 35 L15.5 24.5 H48.5 L57 35 L32 60 Z"/>
+  <path class="ink-2" d="M7 35 L15.5 24.5 H48.5 L57 35 Z"/>
+  <g class="facet" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.9">
+    <path d="M7.8 35 H56.2"/>
+    <path d="M15.5 24.5 L22 35 L32 24.5 L42 35 L48.5 24.5"/>
+    <path d="M22 35 L32 59 L42 35"/>
+  </g>
+  <!-- Gorrito navideño -->
+  <g class="line" transform="rotate(-14 40 22)" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M28 21 C29 12 34 5.5 41.5 4.5 C48.5 3.6 54.5 7.5 57 13.5 C54 12 50.5 12.2 48.6 14.4 C50 16.4 51 18.8 51.6 21 Z" fill="#C8102E"/>
+    <rect x="25.5" y="19.5" width="28.5" height="7" rx="3.5" fill="#FFFFFF"/>
+    <circle cx="57.4" cy="14.6" r="4.2" fill="#FFFFFF"/>
+  </g>
 </svg>

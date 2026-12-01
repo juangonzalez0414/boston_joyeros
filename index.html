@@ -2,490 +2,748 @@
 <html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BOSTON JOYEROS - Elegancia en Oro y Plata</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Boston Joyeros · Joyería en Oro 18K y Plata 925 en Ibagué</title>
+    <meta name="description" content="Boston Joyeros: joyería en Oro 18K y Plata Ley 925 en el C.C. Los Panches, Ibagué. Anillos, candongas y diseños a medida. Encuentre el regalo perfecto esta Navidad.">
+    <meta name="theme-color" content="#FBFBFD">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Boston Joyeros · Regale para siempre">
+    <meta property="og:description" content="Joyería en Oro 18K y Plata 925 en Ibagué. Piezas clásicas y diseños a medida.">
+    <meta property="og:image" content="src/img/4.png">
+    <meta property="og:locale" content="es_CO">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-    <link rel="shortcut icon" href="./favicon.svg">
-    
-    <!-- Tailwind CSS (Production) -->
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <link rel="mask-icon" href="./logo.svg" color="#1D1D1F">
+
+    <!-- Marca que JS está disponible (las animaciones de aparición solo aplican con JS) -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <!-- Estilos (Tailwind compilado) -->
     <link href="./dist/output.css" rel="stylesheet">
 
-    <!-- Fonts -->
+    <!-- Inter: respaldo de SF Pro en equipos que no son Apple -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Íconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- AOS (Animate On Scroll) -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "JewelryStore",
+      "name": "Boston Joyeros",
+      "image": "src/img/4.png",
+      "telephone": "+57 317 552 6605",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "C.C. Los Panches, Local 12",
+        "addressLocality": "Ibagué",
+        "addressRegion": "Tolima",
+        "addressCountry": "CO"
+      },
+      "openingHours": "Mo-Sa 09:00-19:00",
+      "sameAs": [
+        "https://www.instagram.com/boston_joyeros_1/",
+        "https://www.facebook.com/profile.php?id=100095451196858",
+        "https://www.tiktok.com/@bostonjoyeros2"
+      ]
+    }
+    </script>
 </head>
-<body class="bg-pearl text-onyx font-montserrat overflow-x-hidden">
+<body class="bg-paper text-ink font-sans pb-[calc(58px+env(safe-area-inset-bottom))] md:pb-0">
 
-    <!-- Navigation -->
-    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6 px-4 sm:px-6 md:px-8 flex justify-between items-center min-w-0">
-        <div class="text-lg sm:text-xl md:text-2xl font-playfair font-bold tracking-[0.12em] sm:tracking-[0.18em] md:tracking-[0.2em] text-onyx uppercase leading-none min-w-0 max-w-[72%] sm:max-w-none">
-            BOSTON <span class="text-gold">JOYEROS</span>
-        </div>
-        <ul class="hidden md:flex space-x-12 text-xs uppercase tracking-widest font-semibold text-onyx/70">
-            <li><a href="#inicio" class="hover:text-gold transition-colors duration-300">Inicio</a></li>
-            <li><a href="#nosotros" class="hover:text-gold transition-colors duration-300">Nosotros</a></li>
-            <li><a href="#colecciones" class="hover:text-gold transition-colors duration-300">Colecciones</a></li>
-            <li><a href="#contacto" class="hover:text-gold transition-colors duration-300">Contacto</a></li>
-        </ul>
-        <div id="mobile-menu-btn" class="md:hidden text-onyx text-2xl cursor-pointer">
-            <i class="fas fa-bars"></i>
-        </div>
-    </nav>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] btn-pill btn-dark">Saltar al contenido</a>
 
-    <!-- Mobile Menu Overlay -->
-    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center translate-x-full transition-transform duration-500">
-        <div id="close-menu-btn" class="absolute top-8 right-8 text-3xl text-onyx cursor-pointer">
-            <i class="fas fa-times"></i>
-        </div>
-        <ul class="text-center space-y-8 text-lg uppercase tracking-widest font-semibold text-onyx">
-            <li><a href="#inicio" class="mobile-link hover:text-gold transition-colors">Inicio</a></li>
-            <li><a href="#nosotros" class="mobile-link hover:text-gold transition-colors">Nosotros</a></li>
-            <li><a href="#colecciones" class="mobile-link hover:text-gold transition-colors">Colecciones</a></li>
-            <li><a href="#contacto" class="mobile-link hover:text-gold transition-colors">Contacto</a></li>
-        </ul>
-        <div class="mt-12 flex gap-8">
-            <a href="#" class="text-onyx/40 hover:text-gold transition-colors"><i class="fab fa-instagram text-xl"></i></a>
-            <a href="#" class="text-onyx/40 hover:text-gold transition-colors"><i class="fab fa-whatsapp text-xl"></i></a>
-        </div>
-    </div>
+    <!-- ===================== NAVEGACIÓN ===================== -->
+    <header id="site-header" class="fixed top-0 inset-x-0 z-50">
+        <nav class="nav-glass" aria-label="Principal">
+            <div class="mx-auto max-w-[1120px] h-[52px] px-4 sm:px-6 flex items-center justify-between gap-4">
+                <a href="#inicio" class="flex items-center gap-2.5 shrink-0" aria-label="Boston Joyeros, ir al inicio">
+                    <img src="logo.svg" alt="" width="30" height="30" class="w-[30px] h-[30px] -mt-1">
+                    <span class="text-[17px] font-semibold tracking-[-0.02em] whitespace-nowrap">Boston Joyeros</span>
+                </a>
 
-    <!-- Hero Section -->
-    <header id="inicio" class="relative min-h-[100svh] md:min-h-screen flex items-center justify-center overflow-hidden bg-white">
-        <!-- Luxury Background with subtle overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="src/img/1.png" 
-                 alt="Luxury Jewelry Background" 
-                 class="w-full h-full object-cover opacity-20">
-            <div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
-        </div>
+                <ul class="hidden md:flex items-center gap-7 lg:gap-9">
+                    <li><a href="#regalos" class="nav-link" data-spy="regalos">Regalos</a></li>
+                    <li><a href="#colecciones" class="nav-link" data-spy="colecciones">Colecciones</a></li>
+                    <li><a href="#nosotros" class="nav-link" data-spy="nosotros">Nosotros</a></li>
+                    <li><a href="#visitenos" class="nav-link" data-spy="visitenos">Visítenos</a></li>
+                </ul>
 
-        <div class="relative z-10 container mx-auto px-4 sm:px-6 pt-28 pb-14 sm:py-20 md:py-0 grid md:grid-cols-2 items-center gap-10 md:gap-12">
-            <div data-aos="fade-right" data-aos-duration="1200" class="text-center md:text-left">
-                <span class="text-gold-dark tracking-[0.25em] sm:tracking-[0.35em] md:tracking-[0.4em] uppercase text-[10px] md:text-xs mb-4 block font-bold">Ibagué • Tolima</span>
-                <h1 class="text-4xl min-[360px]:text-5xl sm:text-6xl md:text-8xl font-playfair mb-6 leading-[1.05] text-onyx break-words">
-                    Pureza & <br class="hidden sm:block"> <span class="italic text-gold-light">Distinción</span>
-                </h1>
-                <p class="text-base md:text-lg text-onyx/60 mb-10 font-light tracking-wide leading-relaxed max-w-md mx-auto md:mx-0">
-                    Descubra la armonía perfecta entre el Oro de 18K y la Plata de Ley en el corazón de la ciudad.
-                </p>
-                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 sm:gap-6">
-                    <a href="#colecciones" class="w-full sm:w-auto px-8 sm:px-10 py-4 bg-onyx text-white font-bold uppercase tracking-widest text-[10px] sm:text-xs hover:bg-gold-dark transition-all duration-500 shadow-xl text-center">
-                        Ver Catálogo
-                    </a>
-                    <a href="#contacto" class="w-full sm:w-auto px-8 sm:px-10 py-4 border-b-2 border-gold text-onyx font-bold uppercase tracking-widest text-[10px] sm:text-xs hover:text-gold transition-all duration-300 text-center">
-                        Nuestra Tienda
+                <div class="flex items-center gap-2">
+                    <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex btn-pill btn-dark btn-sm">
+                        <i class="fab fa-whatsapp"></i> Escríbanos
                     </a>
                 </div>
             </div>
-            <div class="hidden md:block relative" data-aos="fade-left" data-aos-duration="1500">
-                <div class="relative z-10 card-shadow border-[15px] border-white overflow-hidden rounded-sm">
-                    <img src="src/img/4.png" alt="Luxury Ring" class="w-full hover:scale-110 transition-transform duration-1000">
-                </div>
-                <div class="absolute -top-10 -right-10 w-64 h-64 bg-gold/10 -z-10 rounded-full blur-3xl"></div>
-                <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-gold/5 -z-10 rounded-full blur-2xl"></div>
-            </div>
-        </div>
+        </nav>
 
-        <!-- Scroll Indicator -->
-        <div class="hidden md:flex absolute bottom-10 left-10 flex-col items-center gap-4 opacity-30">
-            <span class="[writing-mode:vertical-lr] uppercase tracking-[0.3em] text-[10px] font-bold">Scroll</span>
-            <div class="w-px h-12 bg-onyx"></div>
+        <!-- Aviso de temporada -->
+        <div id="ribbon" class="bg-sand text-center text-[13px] sm:text-[14px] text-ink/80 px-4 py-2.5 transition-[margin,opacity] duration-500">
+            Temporada de regalos: le ayudamos a elegir la joya perfecta.
+            <a href="#regalos" class="link-arrow whitespace-nowrap">Ver la guía <span class="chev">›</span></a>
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="nosotros" class="py-20 md:py-32 bg-white">
-        <div class="container mx-auto px-6">
-            <div class="max-w-4xl mx-auto text-center mb-16 md:mb-20" data-aos="fade-up">
-                <h2 class="text-gold text-sm font-bold tracking-[0.5em] uppercase mb-4">Nuestra Esencia</h2>
-                <h3 class="text-3xl md:text-5xl font-playfair text-onyx mb-8">Boston Joyeros: Un Legado de Brillo en Ibagué</h3>
-                <div class="gold-line mb-10"></div>
-                <p class="text-lg md:text-xl text-onyx/70 leading-relaxed font-light italic px-4">
-                    "Ubicados en el Centro Comercial Los Panches, Local 12, transformamos sus deseos en piezas eternas de oro y plata."
-                </p>
+    <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section id="inicio" class="relative overflow-hidden pt-[136px] sm:pt-[150px] pb-16 sm:pb-24">
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+            <div class="absolute left-1/2 -translate-x-1/2 -top-40 w-[1100px] h-[700px] rounded-full bg-[radial-gradient(closest-side,#F5EFE6,transparent)]"></div>
+            <canvas id="snow"></canvas>
+        </div>
+
+        <div class="relative mx-auto max-w-[1120px] px-5 sm:px-6 text-center">
+            <div class="reveal flex justify-center">
+                <span class="open-status inline-flex items-center gap-2 rounded-full bg-white/80 px-3.5 py-1.5 text-[12.5px] text-ink-2 shadow-[inset_0_0_0_1px_rgba(29,29,31,.07)]">
+                    <span class="status-dot w-2 h-2 rounded-full"></span>
+                    <span class="status-text">Lun a sáb · 9:00 a. m. a 7:00 p. m.</span>
+                </span>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="p-8 md:p-10 bg-pearl hover:bg-white transition-all duration-500 card-shadow group border-t-4 border-transparent hover:border-gold" data-aos="fade-up" data-aos-delay="100">
-                    <i class="fas fa-gem text-3xl text-gold mb-6 group-hover:scale-110 transition-transform"></i>
-                    <h4 class="text-xl font-playfair font-bold mb-4">Calidad Certificada</h4>
-                    <p class="text-onyx/60 text-sm leading-relaxed">Solo trabajamos con Oro de 18 Kilates y Plata Ley 925, garantizando la pureza en cada gramo.</p>
-                </div>
-                <div class="p-8 md:p-10 bg-pearl hover:bg-white transition-all duration-500 card-shadow group border-t-4 border-transparent hover:border-gold" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-magic text-3xl text-gold mb-6 group-hover:scale-110 transition-transform"></i>
-                    <h4 class="text-xl font-playfair font-bold mb-4">Diseño a Medida</h4>
-                    <p class="text-onyx/60 text-sm leading-relaxed">Creamos la joya de sus sueños desde cero, con atención personalizada y profesionalismo.</p>
-                </div>
-                <div class="p-8 md:p-10 bg-pearl hover:bg-white transition-all duration-500 card-shadow group border-t-4 border-transparent hover:border-gold" data-aos="fade-up" data-aos-delay="300">
-                    <i class="fas fa-award text-3xl text-gold mb-6 group-hover:scale-110 transition-transform"></i>
-                    <h4 class="text-xl font-playfair font-bold mb-4">Garantía Real</h4>
-                    <p class="text-onyx/60 text-sm leading-relaxed">Nuestro respaldo técnico y mantenimiento aseguran que su joya luzca siempre como el primer día.</p>
+
+            <p class="reveal eyebrow mt-7" style="--d:80ms">Navidad <span class="season-year">2026</span></p>
+            <h1 class="reveal headline-xl mt-3 text-[clamp(2.75rem,10vw,6rem)]" style="--d:140ms">
+                Regale <span class="text-champagne whitespace-nowrap">para siempre.</span>
+            </h1>
+            <p class="reveal lead mt-5 mx-auto max-w-[620px] text-[clamp(1.1rem,2.4vw,1.5rem)]" style="--d:220ms">
+                Joyas en Oro 18K y Plata Ley 925, hechas para acompañar toda la vida. En el corazón de Ibagué.
+            </p>
+
+            <div class="reveal mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-4" style="--d:300ms">
+                <a href="#regalos" class="btn-pill btn-dark">Ver la guía de regalos</a>
+                <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20estoy%20buscando%20un%20regalo.%20%C2%BFMe%20pueden%20asesorar%3F" target="_blank" rel="noopener noreferrer" class="link-arrow text-[17px]">Hablar con un asesor <span class="chev">›</span></a>
+            </div>
+
+            <!-- Accesos rápidos (estilo íconos de app) -->
+            <nav aria-label="Accesos rápidos" class="reveal mt-10 sm:mt-12 mx-auto max-w-[460px] grid grid-cols-4 gap-2 sm:gap-4" style="--d:380ms">
+                <a href="#regalos" class="app-icon">
+                    <span class="app-icon-tile bg-blush text-blush-ink"><i class="fas fa-gift"></i></span>
+                    <span class="app-icon-label">Regalos</span>
+                </a>
+                <a href="#colecciones" class="app-icon">
+                    <span class="app-icon-tile bg-sand text-gold-ink"><i class="fas fa-ring"></i></span>
+                    <span class="app-icon-label">Anillos</span>
+                </a>
+                <a href="#regalos" data-open-tab="unico" class="app-icon">
+                    <span class="app-icon-tile bg-sage text-sage-ink"><i class="fas fa-gem"></i></span>
+                    <span class="app-icon-label">A medida</span>
+                </a>
+                <a href="#visitenos" class="app-icon">
+                    <span class="app-icon-tile bg-[#E6ECF3] text-[#4A6585]"><i class="fas fa-location-dot"></i></span>
+                    <span class="app-icon-label">Cómo llegar</span>
+                </a>
+            </nav>
+
+            <!-- Imagen principal con zoom ligado al scroll -->
+            <div class="reveal-scale mt-12 sm:mt-16 mx-auto max-w-[980px]" style="--d:200ms">
+                <div id="hero-media" class="hero-media relative overflow-hidden bg-white soft-shadow">
+                    <img src="src/img/4.png" alt="Anillo de oro 18K con diamantes y cruz central en esmalte negro, Boston Joyeros" width="1748" height="1240" class="w-full h-auto" fetchpriority="high">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Collections Section -->
-    <section id="colecciones" class="py-20 md:py-32 bg-pearl">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center md:items-end mb-16 gap-6 text-center md:text-left" data-aos="fade-up">
-                <div>
-                    <h2 class="text-gold text-sm font-bold tracking-[0.5em] uppercase mb-4">Colecciones</h2>
-                    <h3 class="text-4xl md:text-6xl font-playfair text-onyx leading-tight">Piezas que Narran <br> Historias</h3>
+    <!-- ===================== DECLARACIÓN (se ilumina al hacer scroll) ===================== -->
+    <section class="py-20 sm:py-28 lg:py-36">
+        <div class="mx-auto max-w-[980px] px-5 sm:px-6">
+            <p id="scrub" class="scrub-text headline-lg text-[clamp(1.9rem,5.2vw,3.5rem)] text-ink">
+                Oro 18K y Plata Ley 925. Clásicos que no pasan de moda y piezas creadas a su medida. Atención personal, de principio a fin.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== GUÍA DE REGALOS ===================== -->
+    <section id="regalos" class="bg-mist py-20 sm:py-28">
+        <div class="mx-auto max-w-[1120px] px-5 sm:px-6">
+            <div class="text-center">
+                <p class="reveal eyebrow">Guía de regalos</p>
+                <h2 class="reveal headline-lg mt-3 text-[clamp(2.25rem,6vw,4rem)]" style="--d:80ms">¿Para quién es el regalo?</h2>
+                <div id="countdown" class="reveal mt-6" style="--d:160ms">
+                    <span class="countdown-pill">
+                        <i class="fas fa-snowflake text-gold text-[13px]"></i>
+                        <span id="countdown-text">Faltan pocos días para Nochebuena</span>
+                    </span>
                 </div>
-                <p class="text-onyx/50 max-w-xs text-right hidden md:block italic font-light">
-                    Una curaduría exclusiva de los metales más nobles para los gustos más exigentes.
-                </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Gold -->
-                <div class="relative group h-[400px] md:h-[600px] overflow-hidden bg-white shadow-2xl" data-aos="zoom-in">
-                    <img src="src/img/2.png" 
-                         alt="Gold" class="w-full h-full object-cover grayscale-[50%] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-6 md:p-10 translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
-                        <div class="bg-white p-6 md:p-8 card-shadow">
-                            <h4 class="text-xl md:text-2xl font-playfair font-bold mb-2 leading-snug break-words hyphens-auto">Esplendor en Oro</h4>
-                            <p class="text-xs uppercase tracking-widest text-gold font-bold mb-4 italic">Colección 18K</p>
-                            <button type="button" data-explore data-title="Esplendor en Oro" data-subtitle="Colección 18K" data-info="Piezas en Oro 18K con acabados de alta calidad. Ideal para regalos, ocasiones especiales y uso diario." class="text-[10px] font-bold uppercase tracking-[0.3em] text-onyx border-b border-gold pb-1 hover:text-gold transition-colors">Explorar</button>
-                        </div>
-                    </div>
+            <!-- Control segmentado -->
+            <div class="reveal mt-10 flex justify-center" style="--d:220ms">
+                <div id="seg" role="tablist" aria-label="Elegir tipo de regalo" class="relative inline-grid grid-cols-3 p-1 rounded-full bg-[rgba(29,29,31,.06)] w-full max-w-[460px]">
+                    <span id="seg-indicator" class="absolute top-1 bottom-1 left-1 rounded-full bg-white shadow-[0_2px_8px_rgba(0,0,0,.08)] transition-[transform,width] duration-500 ease-[cubic-bezier(.16,1,.3,1)]" aria-hidden="true"></span>
+                    <button role="tab" id="tab-ella" aria-controls="panel-ella" aria-selected="true" data-tab="ella" class="seg-btn relative z-10 min-h-[40px] px-2 text-[14px] sm:text-[15px] font-medium rounded-full transition-colors">Para ella</button>
+                    <button role="tab" id="tab-el" aria-controls="panel-el" aria-selected="false" tabindex="-1" data-tab="el" class="seg-btn relative z-10 min-h-[40px] px-2 text-[14px] sm:text-[15px] font-medium rounded-full text-ink-2 transition-colors">Para él</button>
+                    <button role="tab" id="tab-unico" aria-controls="panel-unico" aria-selected="false" tabindex="-1" data-tab="unico" class="seg-btn relative z-10 min-h-[40px] px-2 text-[14px] sm:text-[15px] font-medium rounded-full text-ink-2 transition-colors">Algo único</button>
                 </div>
+            </div>
 
-                <!-- Silver -->
-                <div class="relative group h-[400px] md:h-[600px] overflow-hidden bg-white shadow-2xl md:mt-12" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="src/img/3.png" 
-                         alt="Silver" class="w-full h-full object-cover grayscale-[50%] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-6 md:p-10 translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
-                        <div class="bg-white p-6 md:p-8 card-shadow">
-                            <h4 class="text-xl md:text-2xl font-playfair font-bold mb-2 leading-snug break-words hyphens-auto">Candongas Oro</h4>
-                            <p class="text-xs uppercase tracking-widest text-gold font-bold mb-4 italic">18k</p>
-                            <button type="button" data-explore data-title="Candongas Oro" data-subtitle="18K" data-info="Candongas en Oro 18K con diseño elegante. Podemos ayudarte con medidas, peso aproximado y opciones de referencia." class="text-[10px] font-bold uppercase tracking-[0.3em] text-onyx border-b border-gold pb-1 hover:text-gold transition-colors">Explorar</button>
+            <!-- Paneles (apilados en la misma celda: sin saltos de altura) -->
+            <div class="reveal mt-8 sm:mt-10 grid" style="--d:280ms">
+                <article id="panel-ella" role="tabpanel" aria-labelledby="tab-ella" data-panel="ella" class="panel [grid-area:1/1] tile bg-blush grid md:grid-cols-2 items-center transition-opacity duration-700">
+                    <div class="p-7 sm:p-12 lg:p-16 text-center md:text-left order-2 md:order-1">
+                        <p class="text-[14px] font-semibold text-blush-ink">Para ella</p>
+                        <h3 class="headline-md mt-2 text-[clamp(1.75rem,3.6vw,2.6rem)]">Anillos y candongas que enamoran.</h3>
+                        <p class="lead mt-4 text-[17px]">Solitarios, argollas y candongas en Oro 18K. Un clásico que se lleva todos los días y nunca pasa de moda.</p>
+                        <div class="mt-7 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3">
+                            <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20busco%20un%20regalo%20para%20ella%20(anillos%20o%20candongas).%20%C2%BFQu%C3%A9%20opciones%20tienen%3F" target="_blank" rel="noopener noreferrer" class="btn-pill btn-dark"><i class="fab fa-whatsapp"></i> Ver opciones</a>
+                            <a href="#colecciones" class="link-arrow">Ver colecciones <span class="chev">›</span></a>
                         </div>
                     </div>
+                    <div class="order-1 md:order-2 p-5 sm:p-8 md:pl-0">
+                        <img src="src/img/2.png" alt="Anillo solitario en oro 18K con diamante" width="600" height="700" loading="lazy" class="w-full max-w-[340px] md:max-w-none mx-auto rounded-[22px] aspect-[6/7] object-cover">
+                    </div>
+                </article>
+
+                <article id="panel-el" role="tabpanel" aria-labelledby="tab-el" data-panel="el" class="panel [grid-area:1/1] tile bg-sage grid md:grid-cols-2 items-center transition-opacity duration-700 opacity-0 pointer-events-none" inert>
+                    <div class="p-7 sm:p-12 lg:p-16 text-center md:text-left order-2 md:order-1">
+                        <p class="text-[14px] font-semibold text-sage-ink">Para él</p>
+                        <h3 class="headline-md mt-2 text-[clamp(1.75rem,3.6vw,2.6rem)]">Anillos de oro con carácter.</h3>
+                        <p class="lead mt-4 text-[17px]">Piezas sobrias y elegantes en Oro 18K, pensadas para quien aprecia los detalles que duran.</p>
+                        <div class="mt-7 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3">
+                            <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20busco%20un%20regalo%20para%20%C3%A9l.%20%C2%BFQu%C3%A9%20opciones%20tienen%3F" target="_blank" rel="noopener noreferrer" class="btn-pill btn-dark"><i class="fab fa-whatsapp"></i> Ver opciones</a>
+                            <a href="#colecciones" class="link-arrow">Ver colecciones <span class="chev">›</span></a>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 p-5 sm:p-8 md:pl-0">
+                        <div class="w-full max-w-[340px] md:max-w-none mx-auto rounded-[22px] aspect-[6/7] bg-white overflow-hidden">
+                            <img src="src/img/4.png" alt="Anillo de oro 18K para hombre con cruz y diamantes" width="1748" height="1240" loading="lazy" class="w-full h-full object-cover scale-[1.4]">
+                        </div>
+                    </div>
+                </article>
+
+                <article id="panel-unico" role="tabpanel" aria-labelledby="tab-unico" data-panel="unico" class="panel [grid-area:1/1] tile bg-sand grid md:grid-cols-2 items-center transition-opacity duration-700 opacity-0 pointer-events-none" inert>
+                    <div class="p-7 sm:p-12 lg:p-16 text-center md:text-left order-2 md:order-1">
+                        <p class="text-[14px] font-semibold text-gold-ink">Algo único</p>
+                        <h3 class="headline-md mt-2 text-[clamp(1.75rem,3.6vw,2.6rem)]">Una joya diseñada solo para esa persona.</h3>
+                        <p class="lead mt-4 text-[17px]">Oro blanco, diamantes o esmeraldas: creamos la pieza desde cero según su idea y presupuesto. Escríbanos con tiempo para tenerla lista.</p>
+                        <div class="mt-7 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3">
+                            <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quiero%20cotizar%20una%20joya%20personalizada%20para%20regalar." target="_blank" rel="noopener noreferrer" class="btn-pill btn-dark"><i class="fab fa-whatsapp"></i> Cotizar mi diseño</a>
+                            <a href="#nosotros" class="link-arrow">Cómo trabajamos <span class="chev">›</span></a>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 p-5 sm:p-8 md:pl-0">
+                        <img src="src/img/1.png" alt="Anillo en oro blanco con esmeralda y diamantes" width="600" height="700" loading="lazy" class="w-full max-w-[340px] md:max-w-none mx-auto rounded-[22px] aspect-[6/7] object-cover">
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== COLECCIONES ===================== -->
+    <section id="colecciones" class="py-20 sm:py-28">
+        <div class="mx-auto max-w-[1120px] px-5 sm:px-6">
+            <div class="text-center max-w-[720px] mx-auto">
+                <p class="reveal eyebrow">Colecciones</p>
+                <h2 class="reveal headline-lg mt-3 text-[clamp(2.25rem,6vw,4rem)]" style="--d:80ms">Piezas que narran historias.</h2>
+                <p class="reveal lead mt-4 text-[clamp(1.05rem,2vw,1.3rem)]" style="--d:140ms">Toque una pieza para conocer más o consultarla al instante.<span class="sm:hidden"> Deslice para ver todas.</span></p>
+            </div>
+
+            <div id="carousel" class="carousel mt-10 sm:mt-16 -mx-5 px-5 flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-5 sm:mx-0 sm:px-0 sm:grid sm:gap-6 sm:grid-cols-2 lg:grid-cols-3 sm:overflow-visible">
+                <article class="reveal tile bg-mist shrink-0 w-[84%] snap-center sm:w-auto" style="--d:0ms">
+                    <button type="button" data-explore data-title="Esplendor en Oro" data-subtitle="Colección 18K" data-info="Piezas en Oro 18K con acabados de alta calidad. Ideales para regalos, ocasiones especiales y uso diario." class="block w-full text-center cursor-pointer">
+                        <div class="px-7 pt-9">
+                            <p class="text-[13px] font-semibold text-gold-ink">Colección 18K</p>
+                            <h3 class="headline-md mt-1.5 text-[26px]">Esplendor en Oro</h3>
+                            <span class="link-arrow mt-3 text-[15px]">Más información <span class="chev">›</span></span>
+                        </div>
+                        <div class="mt-6 px-5 pb-5">
+                            <div class="rounded-[20px] overflow-hidden aspect-[6/7]">
+                                <img src="src/img/2.png" alt="Anillo solitario en oro 18K con diamante central y baguettes laterales" width="600" height="700" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </button>
+                </article>
+
+                <article class="reveal tile bg-mist shrink-0 w-[84%] snap-center sm:w-auto" style="--d:120ms">
+                    <button type="button" data-explore data-title="Candongas de Oro" data-subtitle="Oro 18K" data-info="Candongas en Oro 18K con diseño elegante. Le ayudamos con medidas, peso aproximado y opciones de referencia." class="block w-full text-center cursor-pointer">
+                        <div class="px-7 pt-9">
+                            <p class="text-[13px] font-semibold text-gold-ink">Oro 18K</p>
+                            <h3 class="headline-md mt-1.5 text-[26px]">Candongas de Oro</h3>
+                            <span class="link-arrow mt-3 text-[15px]">Más información <span class="chev">›</span></span>
+                        </div>
+                        <div class="mt-6 px-5 pb-5">
+                            <div class="rounded-[20px] overflow-hidden aspect-[6/7]">
+                                <img src="src/img/3.png" alt="Candongas en oro 18K: argollas lisas, cuadradas y trenzadas" width="600" height="700" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </button>
+                </article>
+
+                <article class="reveal tile bg-mist shrink-0 w-[84%] snap-center sm:w-auto sm:col-span-2 lg:col-span-1" style="--d:240ms">
+                    <button type="button" data-explore data-title="Oro Blanco, Diamantes y Esmeraldas" data-subtitle="Personalizado" data-info="Diseños personalizados en oro y piedras preciosas. Escríbanos para cotizar según medidas, tipo de piedra y presupuesto." class="w-full text-center cursor-pointer flex flex-col sm:grid sm:grid-cols-2 sm:items-center lg:flex">
+                        <div class="px-7 pt-9 sm:pt-0 lg:pt-9">
+                            <p class="text-[13px] font-semibold text-gold-ink">Personalizado</p>
+                            <h3 class="headline-md mt-1.5 text-[26px]">Oro Blanco, Diamantes y Esmeraldas</h3>
+                            <span class="link-arrow mt-3 text-[15px]">Más información <span class="chev">›</span></span>
+                        </div>
+                        <div class="w-full mt-6 sm:mt-0 lg:mt-6 px-5 pb-5 sm:pt-5 lg:pt-0">
+                            <div class="rounded-[20px] overflow-hidden aspect-[6/7]">
+                                <img src="src/img/1.png" alt="Anillo en oro blanco con esmeralda central y diamantes" width="600" height="700" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </button>
+                </article>
+            </div>
+            <div id="dots" class="sm:hidden mt-5 flex justify-center gap-2" aria-hidden="true">
+                <span class="dot is-active"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== NOSOTROS ===================== -->
+    <section id="nosotros" class="bg-mist py-20 sm:py-28">
+        <div class="mx-auto max-w-[1120px] px-5 sm:px-6">
+            <div class="text-center max-w-[760px] mx-auto">
+                <p class="reveal eyebrow">Nosotros</p>
+                <h2 class="reveal headline-lg mt-3 text-[clamp(2.25rem,6vw,4rem)]" style="--d:80ms">Por qué Boston Joyeros.</h2>
+                <p class="reveal lead mt-4 text-[clamp(1.05rem,2vw,1.3rem)]" style="--d:140ms">Desde el Centro Comercial Los Panches, transformamos sus deseos en piezas eternas de oro y plata.</p>
+            </div>
+
+            <div class="mt-12 sm:mt-16 grid gap-5 sm:gap-6 md:grid-cols-3">
+                <div class="reveal tile bg-white p-8 sm:p-10" style="--d:0ms">
+                    <span class="icon-bubble bg-sand text-gold-ink"><i class="fas fa-gem"></i></span>
+                    <h3 class="headline-md mt-6 text-[22px]">Calidad certificada</h3>
+                    <p class="lead mt-2 text-[16px]">Trabajamos con Oro de 18 kilates y Plata Ley 925, garantizando la pureza en cada gramo.</p>
                 </div>
-
-                <!-- Custom -->
-                <div class="relative group h-[400px] md:h-[600px] overflow-hidden bg-white shadow-2xl" data-aos="zoom-in" data-aos-delay="400">
-                    <img src="src/img/1.png" 
-                         alt="Custom" class="w-full h-full object-cover grayscale-[50%] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-6 md:p-10 translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
-                        <div class="bg-white p-6 md:p-8 card-shadow">
-                            <h4 class="text-xl md:text-2xl font-playfair font-bold mb-2 leading-snug break-words hyphens-auto">Oro Blanco Diamantes y Esmeraldas</h4>
-                            <p class="text-xs uppercase tracking-widest text-gold font-bold mb-4 italic">Personalizado</p>
-                            <button type="button" data-explore data-title="Oro Blanco Diamantes y Esmeraldas" data-subtitle="Personalizado" data-info="Diseños personalizados en oro y piedras. Escríbenos para cotizar según medidas, tipo de piedra y presupuesto." class="text-[10px] font-bold uppercase tracking-[0.3em] text-onyx border-b border-gold pb-1 hover:text-gold transition-colors">Explorar</button>
-                        </div>
-                    </div>
+                <div class="reveal tile bg-white p-8 sm:p-10" style="--d:120ms">
+                    <span class="icon-bubble bg-sage text-sage-ink"><i class="fas fa-pen-nib"></i></span>
+                    <h3 class="headline-md mt-6 text-[22px]">Diseño a medida</h3>
+                    <p class="lead mt-2 text-[16px]">Creamos la joya de sus sueños desde cero, con atención personalizada y profesional.</p>
+                </div>
+                <div class="reveal tile bg-white p-8 sm:p-10" style="--d:240ms">
+                    <span class="icon-bubble bg-blush text-blush-ink"><i class="fas fa-shield-halved"></i></span>
+                    <h3 class="headline-md mt-6 text-[22px]">Garantía real</h3>
+                    <p class="lead mt-2 text-[16px]">Nuestro respaldo técnico y mantenimiento aseguran que su joya luzca siempre como el primer día.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Location Section -->
-    <section id="contacto" class="py-20 md:py-32 bg-white relative">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col lg:flex-row gap-16 lg:gap-20 items-center">
-                <div class="w-full lg:w-1/2 text-center lg:text-left" data-aos="fade-right">
-                    <h2 class="text-gold text-sm font-bold tracking-[0.5em] uppercase mb-4">Ubicación</h2>
-                    <h3 class="text-3xl md:text-6xl font-playfair text-onyx mb-10 leading-tight">Donde nace el <br><span class="text-gold">Detalle Perfecto</span></h3>
-                    
-                    <div class="space-y-8 md:space-y-12">
-                        <div class="flex flex-col md:flex-row items-center lg:items-start gap-4 md:gap-8">
-                            <span class="text-3xl md:text-4xl font-playfair text-gold/20 font-bold">01.</span>
-                            <div>
-                                <h4 class="text-lg font-bold text-onyx uppercase tracking-widest mb-2">Nuestra Boutique</h4>
-                                <p class="text-onyx/60 font-light italic leading-relaxed">C.C. Los Panches, Local 12<br>Ibagué, Tolima - Colombia</p>
-                            </div>
-                        </div>
-                        <div class="flex flex-col md:flex-row items-center lg:items-start gap-4 md:gap-8">
-                            <span class="text-3xl md:text-4xl font-playfair text-gold/20 font-bold">02.</span>
-                            <div>
-                                <h4 class="text-lg font-bold text-onyx uppercase tracking-widest mb-2">Horario Selecto</h4>
-                                <p class="text-onyx/60 font-light italic leading-relaxed">Lunes a Sábado: 9:00 AM a 7:00 PM<br>Atención prioritaria bajo cita previa.</p>
-                            </div>
-                        </div>
-                        <div class="flex flex-col md:flex-row items-center lg:items-start gap-4 md:gap-8">
-                            <span class="text-3xl md:text-4xl font-playfair text-gold/20 font-bold">03.</span>
-                            <div>
-                                <h4 class="text-lg font-bold text-onyx uppercase tracking-widest mb-2">Contacto Directo</h4>
-                                <p class="text-onyx/60 font-light italic leading-relaxed">WhatsApp: +57 3175526605<br>Instagram: @bostonjoyeros</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="w-full lg:w-1/2 relative" data-aos="fade-left">
-                    <div class="aspect-square max-w-[400px] lg:max-w-none mx-auto bg-pearl card-shadow overflow-hidden p-4 rounded-full border border-gold/10 group">
-                        <div class="w-full h-full rounded-full overflow-hidden relative">
-                             <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80&w=800" 
-                                  alt="Map Area" class="w-full h-full object-cover opacity-40 group-hover:scale-110 transition-all duration-[2000ms]">
-                             <div class="absolute inset-0 flex flex-col items-center justify-center p-8 md:p-12 text-center">
-                                 <i class="fas fa-location-dot text-4xl md:text-5xl text-gold mb-6 animate-bounce"></i>
-                                 <h4 class="text-xl md:text-2xl font-playfair text-onyx mb-4">Lo esperamos</h4>
-                                 <p class="text-[10px] text-onyx/50 uppercase tracking-widest mb-8">Ubicación estratégica en el centro de Ibagué</p>
-                                 <a href="https://maps.app.goo.gl/omNQLNvbTcsRSPRR7" target="_blank" class="px-8 py-3 bg-onyx text-white text-[10px] font-bold uppercase tracking-widest hover:bg-gold-dark transition-all">Abrir Mapa</a>
-                             </div>
-                        </div>
-                    </div>
-                </div>
+    <!-- ===================== VISÍTENOS ===================== -->
+    <section id="visitenos" class="py-20 sm:py-28">
+        <div class="mx-auto max-w-[1120px] px-5 sm:px-6">
+            <div class="text-center max-w-[720px] mx-auto">
+                <p class="reveal eyebrow">Visítenos</p>
+                <h2 class="reveal headline-lg mt-3 text-[clamp(2.25rem,6vw,4rem)]" style="--d:80ms">Le esperamos en Ibagué.</h2>
             </div>
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="bg-onyx text-white">
-        <div class="container mx-auto px-6 py-16 md:py-20">
-            <div class="grid gap-12 md:grid-cols-4">
-                <div class="md:col-span-2">
-                    <div class="text-2xl sm:text-3xl md:text-4xl font-playfair font-bold tracking-[0.18em] sm:tracking-[0.25em] uppercase break-words">
-                        BOSTON <span class="text-gold">JOYEROS</span>
-                    </div>
-                    <div class="mt-6 w-24 h-px bg-gold/30"></div>
-                    <p class="mt-6 text-white/60 text-sm leading-relaxed max-w-md">
-                        Joyería en Oro 18K y Plata 925 en Ibagué. Piezas clásicas y personalizadas con atención profesional.
-                    </p>
-                    <div class="mt-6 space-y-2 text-white/50 text-sm">
-                        <div class="flex items-start gap-3">
-                            <i class="fas fa-location-dot mt-1 text-gold/80"></i>
-                            <span>C.C. Los Panches, Local 12 · Ibagué, Tolima</span>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <i class="fab fa-whatsapp mt-1 text-gold/80"></i>
-                            <a href="https://wa.me/573175526605" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
-                                +57 317 552 6605
-                            </a>
-                        </div>
-                    </div>
-                </div>
+            <div class="mt-12 sm:mt-16 grid gap-5 sm:gap-6 lg:grid-cols-5">
+                <div class="reveal tile bg-mist p-7 sm:p-10 lg:col-span-2 flex flex-col">
+                    <span class="open-status inline-flex self-start items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[12.5px] text-ink-2">
+                        <span class="status-dot w-2 h-2 rounded-full"></span>
+                        <span class="status-text">Lun a sáb · 9:00 a. m. a 7:00 p. m.</span>
+                    </span>
 
-                <div>
-                    <div class="text-xs uppercase tracking-[0.35em] text-white/70 font-semibold">Navegación</div>
-                    <ul class="mt-6 space-y-3 text-sm text-white/60">
-                        <li><a href="#inicio" class="hover:text-gold transition-colors">Inicio</a></li>
-                        <li><a href="#nosotros" class="hover:text-gold transition-colors">Nosotros</a></li>
-                        <li><a href="#colecciones" class="hover:text-gold transition-colors">Colecciones</a></li>
-                        <li><a href="#contacto" class="hover:text-gold transition-colors">Contacto</a></li>
+                    <h3 class="headline-md mt-6 text-[22px]">C.C. Los Panches, Local 12</h3>
+                    <p class="text-ink-2 mt-1">Ibagué, Tolima · Lunes a sábado, 9:00 a. m. a 7:00 p. m.</p>
+                    <p class="text-ink-3 text-[14px] mt-1">Atención prioritaria con cita previa.</p>
+
+                    <ul class="ios-list mt-7">
+                        <li><a href="https://maps.app.goo.gl/omNQLNvbTcsRSPRR7" target="_blank" rel="noopener noreferrer" class="ios-row">
+                            <span class="ios-ico bg-[#007AFF]"><i class="fas fa-location-arrow"></i></span>
+                            <span class="ios-row-text">Cómo llegar<small>Abrir en Google Maps</small></span>
+                            <span class="ios-chev">›</span>
+                        </a></li>
+                        <li><a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="ios-row">
+                            <span class="ios-ico bg-[#34C759]"><i class="fab fa-whatsapp"></i></span>
+                            <span class="ios-row-text">WhatsApp<small>+57 317 552 6605</small></span>
+                            <span class="ios-chev">›</span>
+                        </a></li>
+                        <li><a href="tel:+573175526605" class="ios-row">
+                            <span class="ios-ico bg-[#8E8E93]"><i class="fas fa-phone"></i></span>
+                            <span class="ios-row-text">Llamar<small>+57 317 552 6605</small></span>
+                            <span class="ios-chev">›</span>
+                        </a></li>
+                        <li><a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" class="ios-row">
+                            <span class="ios-ico bg-[#B0905A]"><i class="far fa-calendar"></i></span>
+                            <span class="ios-row-text">Agendar cita<small>Atención prioritaria</small></span>
+                            <span class="ios-chev">›</span>
+                        </a></li>
+                        <li><a href="https://www.instagram.com/boston_joyeros_1/" target="_blank" rel="noopener noreferrer" class="ios-row">
+                            <span class="ios-ico bg-[linear-gradient(45deg,#F9A13A,#E1306C,#833AB4)]"><i class="fab fa-instagram"></i></span>
+                            <span class="ios-row-text">Instagram<small>@boston_joyeros_1</small></span>
+                            <span class="ios-chev">›</span>
+                        </a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <div class="text-xs uppercase tracking-[0.35em] text-white/70 font-semibold">Enlaces</div>
-                    <div class="mt-6 space-y-4">
-                        <a href="https://maps.app.goo.gl/omNQLNvbTcsRSPRR7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 text-sm text-white/60 hover:text-gold transition-colors">
-                            <i class="fas fa-map-location-dot text-gold/80"></i>
-                            <span>Abrir ubicación</span>
-                        </a>
-                        <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros,%20vi%20su%20p%C3%A1gina%20web%20y%20estoy%20interesado%20en%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20joyas%20de%20oro%20y%20plata." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 text-sm text-white/60 hover:text-gold transition-colors">
-                            <i class="fas fa-message text-gold/80"></i>
-                            <span>Escribir por WhatsApp</span>
-                        </a>
-                        <div class="pt-2 flex items-center gap-5">
-                            <a href="https://www.instagram.com/boston_joyeros_1/" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors" aria-label="Instagram">
-                                <i class="fab fa-instagram text-xl"></i>
-                            </a>
-                            <a href="https://www.facebook.com/profile.php?id=100095451196858" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors" aria-label="Facebook">
-                                <i class="fab fa-facebook-f text-xl"></i>
-                            </a>
-                            <a href="https://www.tiktok.com/@bostonjoyeros2" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors" aria-label="TikTok">
-                                <i class="fab fa-tiktok text-xl"></i>
-                            </a>
-                            <a href="https://wa.me/573175526605" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors" aria-label="WhatsApp">
-                                <i class="fab fa-whatsapp text-xl"></i>
-                            </a>
-                        </div>
+                <div class="reveal tile bg-mist lg:col-span-3 min-h-[340px] sm:min-h-[420px]" style="--d:120ms">
+                    <iframe
+                        title="Mapa: Centro Comercial Los Panches, Ibagué"
+                        src="https://www.google.com/maps?q=Centro%20Comercial%20Los%20Panches%2C%20Ibagu%C3%A9%2C%20Tolima&output=embed"
+                        class="w-full h-full min-h-[340px] sm:min-h-[420px] block grayscale-[30%]"
+                        style="border:0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-mist text-[12.5px] text-ink-2">
+        <div class="mx-auto max-w-[1120px] px-5 sm:px-6 pt-14 pb-10">
+            <div class="text-center pb-10 border-b border-line">
+                <p class="text-[clamp(1.25rem,3vw,1.6rem)] font-semibold tracking-[-0.02em] text-ink">¡Feliz Navidad y próspero Año Nuevo!</p>
+                <p class="mt-2 text-[14px]">Gracias por permitirnos ser parte de sus celebraciones.</p>
+            </div>
+
+            <div class="py-10 grid gap-10 grid-cols-2 md:grid-cols-4">
+                <div class="col-span-2">
+                    <div class="flex items-center gap-2.5">
+                        <img src="logo.svg" alt="" width="30" height="30" class="w-[30px] h-[30px] -mt-1">
+                        <span class="text-[17px] font-semibold tracking-[-0.02em] text-ink">Boston Joyeros</span>
                     </div>
+                    <p class="mt-4 max-w-sm leading-relaxed">Joyería en Oro 18K y Plata 925 en Ibagué. Piezas clásicas y personalizadas con atención profesional.</p>
+                </div>
+                <div>
+                    <p class="font-semibold text-ink">Explorar</p>
+                    <ul class="mt-3 space-y-2.5">
+                        <li><a href="#regalos" class="hover:text-ink hover:underline">Guía de regalos</a></li>
+                        <li><a href="#colecciones" class="hover:text-ink hover:underline">Colecciones</a></li>
+                        <li><a href="#nosotros" class="hover:text-ink hover:underline">Nosotros</a></li>
+                        <li><a href="#visitenos" class="hover:text-ink hover:underline">Visítenos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-semibold text-ink">Contacto</p>
+                    <ul class="mt-3 space-y-2.5">
+                        <li><a href="https://wa.me/573175526605" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/boston_joyeros_1/" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=100095451196858" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@bostonjoyeros2" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">TikTok</a></li>
+                    </ul>
                 </div>
             </div>
 
-            <div class="mt-14 border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-                <div class="text-[11px] uppercase tracking-[0.25em] sm:tracking-[0.35em] text-white/30 text-center md:text-left break-words">
-                    &copy; <span id="footer-year">2026</span> Boston Joyeros. Todos los derechos reservados.
-                </div>
-                <div class="text-xs text-white/35 text-center md:text-right">
-                    Pureza • Elegancia • Tradición desde Ibagué
-                </div>
+            <div class="pt-6 border-t border-line flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between">
+                <p>Copyright &copy; <span id="footer-year">2026</span> Boston Joyeros. Todos los derechos reservados.</p>
+                <p>C.C. Los Panches, Local 12 · Ibagué, Tolima</p>
             </div>
         </div>
     </footer>
 
-    <div id="explore-modal" class="fixed inset-0 z-[90] hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="explore-modal-title">
-        <div id="explore-modal-backdrop" class="absolute inset-0 bg-onyx/70"></div>
-        <div class="relative min-h-full flex items-end sm:items-center justify-center p-4">
-            <div class="w-full max-w-lg bg-white text-onyx card-shadow rounded-sm overflow-hidden">
-                <div class="p-6 sm:p-8">
-                    <div class="flex items-start justify-between gap-6">
-                        <div>
-                            <p id="explore-modal-subtitle" class="text-xs uppercase tracking-widest text-gold font-bold italic"></p>
-                            <h3 id="explore-modal-title" class="mt-2 text-2xl sm:text-3xl font-playfair font-bold break-words"></h3>
-                        </div>
-                        <button id="explore-modal-close" type="button" class="h-10 w-10 flex items-center justify-center text-onyx/50 hover:text-gold transition-colors" aria-label="Cerrar">
-                            <i class="fas fa-times text-xl"></i>
-                        </button>
-                    </div>
+    <!-- ===================== BARRA DE PESTAÑAS (móvil, estilo iPhone) ===================== -->
+    <nav id="tabbar" class="tabbar md:hidden fixed bottom-0 inset-x-0 z-40" aria-label="Navegación inferior">
+        <div class="grid grid-cols-5 pt-1.5 pb-[max(6px,env(safe-area-inset-bottom))]">
+            <a href="#inicio" class="tab is-active" data-tab-spy="inicio"><i class="fas fa-house"></i><span>Inicio</span></a>
+            <a href="#regalos" class="tab" data-tab-spy="regalos"><i class="fas fa-gift"></i><span>Regalos</span></a>
+            <a href="#colecciones" class="tab" data-tab-spy="colecciones"><i class="fas fa-gem"></i><span>Colecciones</span></a>
+            <a href="#visitenos" class="tab" data-tab-spy="visitenos"><i class="fas fa-location-dot"></i><span>Visítenos</span></a>
+            <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="tab tab-wa"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+        </div>
+    </nav>
 
-                    <p id="explore-modal-info" class="mt-6 text-onyx/70 text-sm leading-relaxed"></p>
+    <!-- Botón flotante WhatsApp (tablet y escritorio) -->
+    <a id="floating-wa"
+       href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n."
+       target="_blank" rel="noopener noreferrer"
+       class="hidden md:flex fixed z-40 h-14 pl-4 pr-5 gap-2.5 rounded-full bg-ink text-white items-center soft-shadow hover:bg-[#3A3A3C] transition-colors duration-300 text-[15px] font-medium"
+       aria-label="Escribir por WhatsApp">
+        <i class="fab fa-whatsapp text-[22px]"></i> Escríbanos
+    </a>
 
-                    <div class="mt-8 flex flex-col sm:flex-row gap-3">
-                        <a id="explore-modal-wa" href="https://wa.me/573175526605" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 bg-onyx text-white font-bold uppercase tracking-widest text-[10px] hover:bg-gold-dark transition-all duration-500 text-center">
-                            Hablar por WhatsApp
-                        </a>
-                        <button id="explore-modal-close-2" type="button" class="w-full sm:w-auto px-8 py-4 border border-gold text-onyx font-bold uppercase tracking-widest text-[10px] hover:text-gold transition-all duration-300">
-                            Cerrar
-                        </button>
+    <!-- ===================== HOJA "MÁS INFORMACIÓN" ===================== -->
+    <div id="sheet" class="sheet fixed inset-0 z-[90] hidden" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+        <div id="sheet-backdrop" class="sheet-backdrop absolute inset-0 bg-ink/30 backdrop-blur-md"></div>
+        <div class="relative min-h-full flex items-end sm:items-center justify-center p-3 sm:p-6">
+            <div id="sheet-panel" class="sheet-panel w-full max-w-[520px] bg-paper rounded-[28px] soft-shadow px-7 pt-3 sm:p-10 pb-[calc(1.75rem+env(safe-area-inset-bottom))]">
+                <div class="sm:hidden mx-auto mb-5 w-10 h-[5px] rounded-full bg-ink/15" aria-hidden="true"></div>
+                <div class="flex items-start justify-between gap-6">
+                    <div>
+                        <p id="sheet-subtitle" class="text-[13px] font-semibold text-gold-ink"></p>
+                        <h3 id="sheet-title" class="headline-md mt-1.5 text-[28px] sm:text-[32px]"></h3>
                     </div>
+                    <button id="sheet-close" type="button" class="w-9 h-9 shrink-0 rounded-full bg-[rgba(29,29,31,.06)] hover:bg-[rgba(29,29,31,.1)] flex items-center justify-center text-ink-2 transition-colors" aria-label="Cerrar">
+                        <i class="fas fa-xmark"></i>
+                    </button>
+                </div>
+                <p id="sheet-info" class="lead mt-5 text-[17px]"></p>
+                <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                    <a id="sheet-wa" href="https://wa.me/573175526605" target="_blank" rel="noopener noreferrer" class="btn-pill btn-dark flex-1"><i class="fab fa-whatsapp"></i> Consultar por WhatsApp</a>
+                    <a href="#visitenos" id="sheet-visit" class="btn-pill btn-light flex-1">Verla en la tienda</a>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Floating Social Media Buttons -->
-    <div id="floating-social" class="fixed flex flex-col gap-3 sm:gap-4 md:gap-6 z-[40]">
-        <!-- Instagram -->
-        <a href="https://www.instagram.com/boston_joyeros_1/" target="_blank" 
-           class="w-10 h-10 md:w-14 md:h-14 bg-white text-onyx rounded-full flex items-center justify-center shadow-2xl md:hover:scale-110 transition-all duration-300 group relative border border-gold/20 origin-bottom-right">
-            <i class="fab fa-instagram text-xl md:text-2xl"></i>
-            <span class="hidden md:block absolute right-full mr-6 bg-onyx text-white px-4 py-2 rounded text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap shadow-xl border-l-4 border-gold">Instagram</span>
-        </a>
-
-        <!-- Facebook -->
-        <a href="https://www.facebook.com/profile.php?id=100095451196858" target="_blank" 
-           class="w-10 h-10 md:w-14 md:h-14 bg-white text-onyx rounded-full flex items-center justify-center shadow-2xl md:hover:scale-110 transition-all duration-300 group relative border border-gold/20 origin-bottom-right">
-            <i class="fab fa-facebook-f text-xl md:text-2xl"></i>
-            <span class="hidden md:block absolute right-full mr-6 bg-onyx text-white px-4 py-2 rounded text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap shadow-xl border-l-4 border-gold">Facebook</span>
-        </a>
-
-        <!-- TikTok -->
-        <a href="https://www.tiktok.com/@bostonjoyeros2" target="_blank" 
-           class="w-10 h-10 md:w-14 md:h-14 bg-white text-onyx rounded-full flex items-center justify-center shadow-2xl md:hover:scale-110 transition-all duration-300 group relative border border-gold/20 origin-bottom-right">
-            <i class="fab fa-tiktok text-xl md:text-2xl"></i>
-            <span class="hidden md:block absolute right-full mr-6 bg-onyx text-white px-4 py-2 rounded text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap shadow-xl border-l-4 border-gold">TikTok</span>
-        </a>
-
-        <!-- WhatsApp -->
-        <a href="https://wa.me/573175526605?text=Hola%20Boston%20Joyeros,%20vi%20su%20p%C3%A1gina%20web%20y%20estoy%20interesado%20en%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20joyas%20de%20oro%20y%20plata." 
-           target="_blank" 
-           class="w-10 h-10 md:w-14 md:h-14 bg-white text-onyx rounded-full flex items-center justify-center shadow-2xl md:hover:scale-110 transition-all duration-300 group relative border border-gold/20 origin-bottom-right">
-            <i class="fab fa-whatsapp text-xl md:text-2xl"></i>
-            <span class="hidden md:block absolute right-full mr-6 bg-onyx text-white px-4 py-2 rounded text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 whitespace-nowrap shadow-xl border-l-4 border-gold">WhatsApp</span>
-        </a>
-    </div>
-
-    <!-- AOS JS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({
-            duration: 1200,
-            once: true,
-            offset: 50,
-        });
+    (() => {
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const $ = (s, el = document) => el.querySelector(s);
+        const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-        // Mobile Menu Logic
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const closeMenuBtn = document.getElementById('close-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
+        // ---------- Años ----------
+        const now = new Date();
+        $('#footer-year').textContent = now.getFullYear();
+        const seasonYear = now.getMonth() === 0 ? now.getFullYear() - 1 : now.getFullYear();
+        $$('.season-year').forEach(el => el.textContent = seasonYear);
 
-        const toggleMenu = (show) => {
-            if (show) {
-                mobileMenu.classList.remove('translate-x-full');
-                document.body.style.overflow = 'hidden';
-            } else {
-                mobileMenu.classList.add('translate-x-full');
-                document.body.style.overflow = '';
-            }
-        };
-
-        mobileMenuBtn.addEventListener('click', () => toggleMenu(true));
-        closeMenuBtn.addEventListener('click', () => toggleMenu(false));
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => toggleMenu(false));
-        });
-
-        const footerYear = document.getElementById('footer-year');
-        if (footerYear) footerYear.textContent = String(new Date().getFullYear());
-
-        const exploreModal = document.getElementById('explore-modal');
-        const exploreModalBackdrop = document.getElementById('explore-modal-backdrop');
-        const exploreModalClose = document.getElementById('explore-modal-close');
-        const exploreModalClose2 = document.getElementById('explore-modal-close-2');
-        const exploreModalTitle = document.getElementById('explore-modal-title');
-        const exploreModalSubtitle = document.getElementById('explore-modal-subtitle');
-        const exploreModalInfo = document.getElementById('explore-modal-info');
-        const exploreModalWa = document.getElementById('explore-modal-wa');
-        const exploreButtons = document.querySelectorAll('[data-explore]');
-
-        let lastActiveElement = null;
-
-        const openExploreModal = ({ title, subtitle, info }) => {
-            if (!exploreModal) return;
-            lastActiveElement = document.activeElement;
-
-            if (exploreModalTitle) exploreModalTitle.textContent = title || '';
-            if (exploreModalSubtitle) exploreModalSubtitle.textContent = subtitle || '';
-            if (exploreModalInfo) exploreModalInfo.textContent = info || 'Escríbenos por WhatsApp para recibir información, disponibilidad y precio.';
-
-            const message = `Hola Boston Joyeros, estoy interesado en: ${title}${subtitle ? ` (${subtitle})` : ''}. ¿Me brindas información y precio?`;
-            if (exploreModalWa) exploreModalWa.href = `https://wa.me/573175526605?text=${encodeURIComponent(message)}`;
-
-            exploreModal.classList.remove('hidden');
-            exploreModal.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-
-            if (exploreModalClose) exploreModalClose.focus();
-        };
-
-        const closeExploreModal = () => {
-            if (!exploreModal) return;
-            exploreModal.classList.add('hidden');
-            exploreModal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-
-            if (lastActiveElement && typeof lastActiveElement.focus === 'function') {
-                lastActiveElement.focus();
-            }
-            lastActiveElement = null;
-        };
-
-        exploreButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                openExploreModal({
-                    title: btn.getAttribute('data-title') || '',
-                    subtitle: btn.getAttribute('data-subtitle') || '',
-                    info: btn.getAttribute('data-info') || '',
+        // ---------- Aparición al hacer scroll ----------
+        const revealEls = $$('.reveal, .reveal-scale');
+        if ('IntersectionObserver' in window && !reduceMotion) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
                 });
+            }, { threshold: 0.04, rootMargin: '0px 0px -4% 0px' });
+            revealEls.forEach(el => io.observe(el));
+        } else {
+            revealEls.forEach(el => el.classList.add('is-visible'));
+        }
+
+        // ---------- Navegación ----------
+        const nav = $('.nav-glass');
+        const ribbon = $('#ribbon');
+        const spyLinks = $$('[data-spy]');
+        const sections = spyLinks.map(a => document.getElementById(a.dataset.spy));
+
+        // ---------- Texto que se ilumina palabra por palabra ----------
+        const scrub = $('#scrub');
+        let words = [];
+        if (scrub && !reduceMotion) {
+            scrub.innerHTML = scrub.textContent.trim().split(/\s+/).map(w => `<span class="w">${w}</span>`).join(' ');
+            words = $$('.w', scrub);
+        }
+
+        const heroMedia = $('#hero-media');
+
+        let ticking = false;
+        const onScroll = () => {
+            const y = window.scrollY;
+            const vh = window.innerHeight;
+
+            nav.classList.toggle('is-scrolled', y > 10);
+            const hideRibbon = y > 60;
+            ribbon.style.marginTop = hideRibbon ? `-${ribbon.offsetHeight}px` : '0px';
+            ribbon.style.opacity = hideRibbon ? '0' : '1';
+
+            // Sección activa en el menú
+            let current = null;
+            sections.forEach(sec => { if (sec && sec.getBoundingClientRect().top <= vh * 0.4) current = sec.id; });
+            spyLinks.forEach(a => {
+                const active = a.dataset.spy === current;
+                a.classList.toggle('is-active', active);
+                if (active) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+            });
+
+            if (!reduceMotion) {
+                // Imagen principal: escala .92 → 1 y radio 36 → 24 px
+                if (heroMedia) {
+                    const r = heroMedia.parentElement.getBoundingClientRect();
+                    const p = Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.9)));
+                    heroMedia.style.setProperty('--hero-scale', (0.92 + 0.08 * p).toFixed(4));
+                    heroMedia.style.setProperty('--hero-radius', `${(36 - 12 * p).toFixed(1)}px`);
+                }
+                // Palabras
+                if (words.length) {
+                    const r = scrub.getBoundingClientRect();
+                    const start = vh * 0.85, end = vh * 0.35;
+                    const p = Math.min(1, Math.max(0, (start - r.top) / (start - end + r.height * 0.5)));
+                    const lit = Math.round(p * words.length);
+                    words.forEach((w, i) => w.classList.toggle('on', i < lit));
+                }
+            }
+            ticking = false;
+        };
+        window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+        window.addEventListener('resize', onScroll);
+        onScroll();
+
+        // ---------- Barra de pestañas: sección activa ----------
+        const tabLinks = $$('[data-tab-spy]');
+        const tabSections = tabLinks.map(a => document.getElementById(a.dataset.tabSpy));
+        const updateTabs = () => {
+            const vh = window.innerHeight;
+            let current = 'inicio';
+            tabSections.forEach(sec => { if (sec && sec.getBoundingClientRect().top <= vh * 0.45) current = sec.id; });
+            // "Nosotros" no tiene pestaña propia: se mantiene marcada "Colecciones"
+            tabLinks.forEach(a => {
+                const on = a.dataset.tabSpy === current;
+                a.classList.toggle('is-active', on);
+                if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+            });
+        };
+        window.addEventListener('scroll', () => requestAnimationFrame(updateTabs), { passive: true });
+        updateTabs();
+
+        // ---------- Carrusel de colecciones (móvil) ----------
+        const carousel = $('#carousel');
+        const dots = $$('#dots .dot');
+        if (carousel && dots.length) {
+            const cards = $$(':scope > article', carousel);
+            const updateDots = () => {
+                const mid = carousel.scrollLeft + carousel.clientWidth / 2;
+                let idx = 0, best = Infinity;
+                cards.forEach((c, i) => {
+                    const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
+                    if (d < best) { best = d; idx = i; }
+                });
+                dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+            };
+            carousel.addEventListener('scroll', () => requestAnimationFrame(updateDots), { passive: true });
+        }
+
+        // ---------- Abierto / cerrado (hora de Colombia) ----------
+        const updateStatus = () => {
+            const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
+                timeZone: 'America/Bogota', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false
+            }).formatToParts(new Date()).map(p => [p.type, p.value]));
+            const day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
+            const mins = (parseInt(parts.hour, 10) % 24) * 60 + parseInt(parts.minute, 10);
+            const openDay = day >= 1 && day <= 6;
+            const isOpen = openDay && mins >= 540 && mins < 1140;
+            let text;
+            if (isOpen) text = 'Abierto ahora · Cierra a las 7:00 p. m.';
+            else if (openDay && mins < 540) text = 'Cerrado · Abre hoy a las 9:00 a. m.';
+            else if (day === 6 || day === 0) text = 'Cerrado · Abre el lunes a las 9:00 a. m.';
+            else text = 'Cerrado · Abre mañana a las 9:00 a. m.';
+            $$('.open-status').forEach(el => {
+                $('.status-text', el).textContent = text;
+                $('.status-dot', el).classList.toggle('is-open', isOpen);
+            });
+        };
+        updateStatus();
+        setInterval(updateStatus, 60000);
+
+        // ---------- Cuenta regresiva a Nochebuena ----------
+        const updateCountdown = () => {
+            const t = new Date();
+            const eve = new Date(t.getFullYear(), 11, 24);
+            const after = new Date(t.getFullYear(), 11, 26);
+            const el = $('#countdown-text');
+            if (t >= eve && t < after) { el.textContent = '¡Feliz Navidad!'; return; }
+            if (t >= after || t.getMonth() < 10) { $('#countdown').hidden = true; return; }
+            const days = Math.ceil((eve - t) / 86400000);
+            el.textContent = days === 1 ? 'Falta 1 día para Nochebuena' : `Faltan ${days} días para Nochebuena`;
+        };
+        updateCountdown();
+        setInterval(updateCountdown, 600000);
+
+        // ---------- Control segmentado (guía de regalos) ----------
+        const seg = $('#seg');
+        const indicator = $('#seg-indicator');
+        const tabs = $$('.seg-btn', seg);
+        const panels = $$('.panel');
+        const selected = () => tabs.find(b => b.getAttribute('aria-selected') === 'true');
+        const moveIndicator = (btn) => {
+            indicator.style.width = `${btn.offsetWidth}px`;
+            indicator.style.transform = `translateX(${btn.offsetLeft - 4}px)`;
+        };
+        const selectTab = (name, focus = false) => {
+            tabs.forEach(b => {
+                const on = b.dataset.tab === name;
+                b.setAttribute('aria-selected', String(on));
+                b.tabIndex = on ? 0 : -1;
+                b.classList.toggle('text-ink-2', !on);
+                if (on) { moveIndicator(b); if (focus) b.focus(); }
+            });
+            panels.forEach(p => {
+                const on = p.dataset.panel === name;
+                p.classList.toggle('opacity-0', !on);
+                p.classList.toggle('pointer-events-none', !on);
+                p.toggleAttribute('inert', !on);
+            });
+        };
+        tabs.forEach((b, i) => {
+            b.addEventListener('click', () => selectTab(b.dataset.tab));
+            b.addEventListener('keydown', (e) => {
+                if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+                selectTab(next.dataset.tab, true);
             });
         });
+        $$('[data-open-tab]').forEach(a => a.addEventListener('click', () => selectTab(a.dataset.openTab)));
+        window.addEventListener('resize', () => moveIndicator(selected()));
+        moveIndicator(selected());
+        if (document.fonts) document.fonts.ready.then(() => moveIndicator(selected()));
 
-        if (exploreModalBackdrop) exploreModalBackdrop.addEventListener('click', closeExploreModal);
-        if (exploreModalClose) exploreModalClose.addEventListener('click', closeExploreModal);
-        if (exploreModalClose2) exploreModalClose2.addEventListener('click', closeExploreModal);
+        // ---------- Hoja "Más información" ----------
+        const sheet = $('#sheet');
+        let lastFocus = null;
+        const openSheet = ({ title, subtitle, info }) => {
+            lastFocus = document.activeElement;
+            $('#sheet-title').textContent = title;
+            $('#sheet-subtitle').textContent = subtitle;
+            $('#sheet-info').textContent = info || 'Escríbanos por WhatsApp para recibir información, disponibilidad y precio.';
+            const msg = `Hola Boston Joyeros, estoy interesado(a) en: ${title}${subtitle ? ` (${subtitle})` : ''}. ¿Me brindan información y precio?`;
+            $('#sheet-wa').href = `https://wa.me/573175526605?text=${encodeURIComponent(msg)}`;
+            sheet.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            requestAnimationFrame(() => requestAnimationFrame(() => sheet.classList.add('is-open')));
+            $('#sheet-close').focus();
+        };
+        const closeSheet = () => {
+            sheet.classList.remove('is-open');
+            document.body.style.overflow = '';
+            setTimeout(() => sheet.classList.add('hidden'), reduceMotion ? 0 : 450);
+            if (lastFocus) lastFocus.focus();
+        };
+        $$('[data-explore]').forEach(b => b.addEventListener('click', () => openSheet({
+            title: b.dataset.title, subtitle: b.dataset.subtitle, info: b.dataset.info
+        })));
+        $('#sheet-backdrop').addEventListener('click', closeSheet);
+        $('#sheet-close').addEventListener('click', closeSheet);
+        $('#sheet-visit').addEventListener('click', closeSheet);
 
+        // Deslizar hacia abajo para cerrar la hoja (como en iPhone)
+        const panel = $('#sheet-panel');
+        let dragY = null, dy = 0;
+        panel.addEventListener('touchstart', (e) => { dragY = e.touches[0].clientY; dy = 0; panel.style.transition = 'none'; }, { passive: true });
+        panel.addEventListener('touchmove', (e) => {
+            if (dragY === null) return;
+            dy = Math.max(0, e.touches[0].clientY - dragY);
+            panel.style.transform = `translateY(${dy}px)`;
+        }, { passive: true });
+        panel.addEventListener('touchend', () => {
+            panel.style.transition = '';
+            panel.style.transform = '';
+            if (dy > 90) closeSheet();
+            dragY = null;
+        });
         window.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && exploreModal && !exploreModal.classList.contains('hidden')) {
-                closeExploreModal();
-            }
+            if (e.key !== 'Escape') return;
+            if (sheet.classList.contains('is-open')) closeSheet();
         });
 
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 100) {
-                nav.classList.add('glass-nav', 'py-4');
-                nav.classList.remove('py-6');
-            } else {
-                nav.classList.remove('glass-nav', 'py-4');
-                nav.classList.add('py-6');
-            }
-        });
+        // ---------- Nieve suave (solo en el inicio) ----------
+        const canvas = $('#snow');
+        if (canvas && !reduceMotion) {
+            const ctx = canvas.getContext('2d');
+            const hero = $('#inicio');
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            let w, h, flakes = [], raf = null;
+            const resize = () => {
+                w = hero.clientWidth; h = hero.clientHeight;
+                canvas.width = w * dpr; canvas.height = h * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                flakes = Array.from({ length: Math.round(Math.min(45, w / 30)) }, () => ({
+                    x: Math.random() * w, y: Math.random() * h,
+                    r: Math.random() * 1.6 + 0.6, vy: Math.random() * 0.3 + 0.12,
+                    ph: Math.random() * 6.28, a: Math.random() * 0.35 + 0.2
+                }));
+            };
+            const draw = () => {
+                ctx.clearRect(0, 0, w, h);
+                for (const f of flakes) {
+                    f.y += f.vy; f.ph += 0.01; f.x += Math.sin(f.ph) * 0.2;
+                    if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
+                    ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.283);
+                    ctx.fillStyle = `rgba(176,144,90,${f.a})`; ctx.fill();
+                }
+                raf = requestAnimationFrame(draw);
+            };
+            new IntersectionObserver(([e]) => {
+                if (e.isIntersecting && !raf) raf = requestAnimationFrame(draw);
+                if (!e.isIntersecting && raf) { cancelAnimationFrame(raf); raf = null; }
+            }).observe(hero);
+            window.addEventListener('resize', resize);
+            resize();
+        }
+    })();
     </script>
 </body>
 </html>
